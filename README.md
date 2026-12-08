@@ -84,12 +84,16 @@
 ### 📊 Activity
 
 <p align="center">
-  <img height="160" src="https://github-readme-stats.vercel.app/api?username=sulthonzh&show_icons=true&theme=github_dark&include_all_commits=true&hide_border=true" />
-  <img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=sulthonzh&theme=github_dark&layout=compact&hide_border=true" />
+  <img height="195" src="https://raw.githubusercontent.com/sulthonzh/sulthonzh/main/profile-summary-card-output/github_dark/3-stats.svg" alt="github stats" />
+  <img height="195" src="https://raw.githubusercontent.com/sulthonzh/sulthonzh/main/profile-summary-card-output/github_dark/2-most-commit-language.svg" alt="most used languages" />
 </p>
 
 <p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com?user=sulthonzh&theme=github-dark&hide_border=true" />
+  <img src="https://streak-stats.demolab.com/?user=sulthonzh&theme=github-dark&hide_border=true" alt="current streak" />
+</p>
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/sulthonzh/sulthonzh/main/profile-summary-card-output/github_dark/4-productive-time.svg" alt="productive time (WIB)" />
 </p>
 
 <picture>
