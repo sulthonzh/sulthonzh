@@ -84,16 +84,12 @@
 ### 📊 Activity
 
 <p align="center">
-  <img height="160" src="https://github-readme-stats.vercel.app/api?username=sulthonzh&show_icons=true&theme=github_dark&bg_color=0d1117&include_all_commits=true&hide_border=true" />
-  <img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=sulthonzh&theme=github_dark&bg_color=0d1117&layout=compact&hide_border=true" />
+  <img height="160" src="https://github-readme-stats.vercel.app/api?username=sulthonzh&show_icons=true&theme=github_dark&include_all_commits=true&hide_border=true" />
+  <img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=sulthonzh&theme=github_dark&layout=compact&hide_border=true" />
 </p>
 
 <p align="center">
   <img src="https://github-readme-streak-stats.herokuapp.com?user=sulthonzh&theme=github-dark&hide_border=true" />
-</p>
-
-<p align="center">
-  <img width="98%" src="https://github-readme-activity-graph.vercel.app/graph?username=sulthonzh&bg_color=0d1117&color=7DD3FC&line=0EA5E9&point=FFFFFF&area=true&area_color=0EA5E9&hide_border=true" alt="contribution graph" />
 </p>
 
 <picture>
