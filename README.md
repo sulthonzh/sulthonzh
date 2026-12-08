@@ -1,4 +1,8 @@
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,100:0EA5E9&height=220&section=header&text=Hi%2C%20I'm%20Sulthon&fontColor=ffffff&desc=Software%20Engineer%20%C2%B7%20AI%20Enthusiast&descAlign=50&fontAlign=50" />
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/sulthonzh/sulthonzh/main/assets/header-light.svg" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/sulthonzh/sulthonzh/main/assets/header-dark.svg" />
+  <img width="100%" alt="Hi, I'm Sulthon - Software Engineer, AI Enthusiast" src="https://raw.githubusercontent.com/sulthonzh/sulthonzh/main/assets/header-dark.svg" />
+</picture>
 
 <p align="center">
   <a href="https://dev.to/sulthonzh"><img src="https://img.shields.io/badge/Dev.to-0A0A0A?style=for-the-badge&logo=dev.to&logoColor=white" /></a>
@@ -104,4 +108,8 @@
 
 ---
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0EA5E9,100:0d1117&height=120&section=footer" />
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/sulthonzh/sulthonzh/main/assets/footer-light.svg" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/sulthonzh/sulthonzh/main/assets/footer-dark.svg" />
+  <img width="100%" alt="footer wave" src="https://raw.githubusercontent.com/sulthonzh/sulthonzh/main/assets/footer-dark.svg" />
+</picture>
