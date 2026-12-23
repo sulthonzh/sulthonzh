@@ -42,25 +42,19 @@
 | Project | Description |
 | --- | --- |
 | [**docker-remote-deployment-action**](https://github.com/sulthonzh/docker-remote-deployment-action) | Deploy to remote Docker from GitHub Actions |
-| [**envguard**](https://github.com/sulthonzh/envguard) | .env validation, secret detection, config sync |
-| [**dotenv-schema**](https://github.com/sulthonzh/dotenv-schema) | Schema-first .env validation → types, validators, docs |
 | [**mcp-audit**](https://github.com/sulthonzh/mcp-audit) | Security scanner for MCP servers |
 
 **Logging & Observability**
 
 | Project | Description |
 | --- | --- |
-| [**logchef**](https://github.com/sulthonzh/logchef) | JSON log viewer CLI · filter, tail, query in terminal |
-| [**logchef-zig**](https://github.com/quadbyte/logchef-zig) | Same tool, rewritten in Zig · 172KB replacing 70MB |
 | [**TelyX**](https://github.com/sulthonzh/TelyX) | Logs, metrics, traces in one dashboard |
 
 **Code Quality & DX**
 
 | Project | Description |
 | --- | --- |
-| [**gitpanic**](https://github.com/sulthonzh/gitpanic) | Undo force-pushes, recover lost commits |
 | [**tsprune**](https://github.com/sulthonzh/tsprune) | Find unused TypeScript exports |
-| [**depwalk**](https://github.com/sulthonzh/depwalk) | Trace why a dependency exists in your node_modules |
 | [**tree-diff**](https://github.com/sulthonzh/tree-diff) | Compare directory trees with content hashes |
 | [**dotforge**](https://github.com/sulthonzh/dotforge) | Sync AI tool configs across projects |
 
@@ -77,11 +71,6 @@
 | Project | Description |
 | --- | --- |
 | [**idx-finance**](https://github.com/sulthonzh/idx-finance) | IDX market data library, zero API key |
-| [**sahamsignal**](https://github.com/sulthonzh/sahamsignal) | Stock screener with technical signals & fundamentals |
-| [**stokku**](https://github.com/sulthonzh/stokku) | Portfolio tracker for Indonesian Stock Exchange |
-| [**tokowrite**](https://github.com/sulthonzh/tokowrite) | AI product descriptions for Tokopedia/Shopee/Bukalapak |
-| [**rupiahtrack**](https://github.com/sulthonzh/rupiahtrack) | Personal finance tracker in IDR |
-| [**ai-untuk-umkm**](https://github.com/sulthonzh/ai-untuk-umkm) | AI consulting tools for Indonesian SMEs |
 
 ---
 
