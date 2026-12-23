@@ -71,6 +71,9 @@
 | Project | Description |
 | --- | --- |
 | [**idx-finance**](https://github.com/sulthonzh/idx-finance) | IDX market data library, zero API key |
+| [**tenant-ledger**](https://github.com/sulthonzh/tenant-ledger) | Multi-tenant double-entry ledger, DB-enforced balanced journals, hash-chained audit |
+| [**subscription-reconciler**](https://github.com/sulthonzh/subscription-reconciler) | Premium entitlement reconciler across in-app, carrier and marketplace, 100% coverage |
+| [**forecourt-sim**](https://github.com/sulthonzh/forecourt-sim) | Fuel-station forecourt equipment simulators, Go, Python and TypeScript clients |
 
 ---
 
